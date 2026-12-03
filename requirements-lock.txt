@@ -2721,9 +2721,9 @@ nvidia-nvjitlink==13.5.37 ; (platform_machine == 'aarch64' and sys_platform == '
     #   nvidia-cufft
     #   nvidia-cusolver
     #   nvidia-cusparse
-nvidia-nvshmem-cu13==3.7.2 ; sys_platform == 'linux' \
-    --hash=sha256:0e748308b9e0a8a8d81859353f3e6c98fbe85a85f652a915a2ba60149a0bd124 \
-    --hash=sha256:b9a4f843c62b5dded8ad33fd6d220e007dcd39f06cee549292f5ba14ce4c235c
+nvidia-nvshmem-cu13==3.8.0 ; sys_platform == 'linux' \
+    --hash=sha256:8120175024f52a64323cfc5d645e95ac7345f1ee243a998d140ce19163285294 \
+    --hash=sha256:81a4d1f666543e6d34df6d2ff940c7da1435e34e186aab6f3c2b48861b64ef38
     # via torch
 nvidia-nvtx==13.2.86 ; (platform_machine == 'aarch64' and sys_platform == 'linux') or (platform_machine == 'x86_64' and sys_platform == 'linux') \
     --hash=sha256:1c6ae1be92fba569dd271f7b9b3056f99f5642726dc6c53d1b93ae4110c398fb \
